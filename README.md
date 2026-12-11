@@ -71,13 +71,14 @@ ronde `Collecting → PaidOut | ClosedShort`.
 
 ## Jalan lokal
 
-Toolchain dipin v1.8.1 di `../tools/` (gno/gnokey/gnodev + GNOROOT
-checkout). Dari folder ini:
+Toolchain dipin v1.8.1 (unduh binary `gno` dari rilis resmi
+gnolang/gno v1.8.1; `GNOROOT` = checkout sumber gno v1.8.1). Dari
+folder ini:
 
 ```bash
-export GNOROOT=$PWD/../tools/gno-src
-../tools/gno test -v ./ulatbulu/...   # 7/7 PASS (2026-12-12)
-../tools/gnodev   # devnet lokal + UI Render
+export GNOROOT=/path/ke/checkout/gno-v1.8.1
+gno test -v ./ulatbulu/...   # 7/7 PASS (2026-12-12)
+gnodev   # devnet lokal + UI Render
 ```
 
 ## Berikutnya
@@ -86,7 +87,12 @@ export GNOROOT=$PWD/../tools/gno-src
    (tx di atas; paket sempat "Not Yet Enabled" lalu di-enable approver
    otomatis GPAS beberapa menit sesudah deploy).
 2. ~~Skrip demo 4 anggota satu siklus penuh on-chain~~ — selesai 12 Des 2026: lingkaran #2 Completed, 4 ronde PaidOut, jaminan kembali, custody 0 (20 jt ugnot in = 20 jt out). Log: `DEMO-LOG.md`, skrip: `demo/demo_cycle.py`, Render: https://onyx.testnets.gno.land/r/g1kc4zsnmkapq3x04up4m9ezh0ggyhflyeq6rp0h/ulatbulu/circle/2
-3. Repo publik + demo video narasi+subtitle + submit DoraHacks.
+3. ~~Repo publik + demo video narasi+subtitle~~ — selesai 12 Des 2026:
+   repo https://github.com/yusufzmmz/ulat-bulu (MIT, tes hijau dari clone
+   bersih), video 101 detik narasi Bahasa Indonesia + subtitle di
+   https://github.com/yusufzmmz/ulat-bulu/releases/tag/v1.0-demo
+   (skrip: `demo/make_video.py`). Draf teks submission: `SUBMISSION-DRAFT.md`.
+   Submit DoraHacks menunggu Agus, sebelum 18 Des 2026 08:00 WIB.
 
 ---
 
