@@ -64,7 +64,7 @@ unrecorded, and the history lives in a notebook or group chat.
 - Repo (publik, MIT): https://github.com/yusufzmmz/ulat-bulu
 - Realm live (Onyx): https://onyx.testnets.gno.land/r/g1kc4zsnmkapq3x04up4m9ezh0ggyhflyeq6rp0h/ulatbulu
 - Demo circle #2 (Completed): https://onyx.testnets.gno.land/r/g1kc4zsnmkapq3x04up4m9ezh0ggyhflyeq6rp0h/ulatbulu/circle/2
-- Demo video (101 detik, narasi Bahasa Indonesia + subtitle):
+- Demo video (249 detik (±4 menit, penjelasan detail sistem + diagram contoh), narasi Bahasa Indonesia + subtitle):
   https://github.com/yusufzmmz/ulat-bulu/releases/download/v1.0-demo/ulat-bulu-demo.mp4
   (halaman rilis: https://github.com/yusufzmmz/ulat-bulu/releases/tag/v1.0-demo)
 

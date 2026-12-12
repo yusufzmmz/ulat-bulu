@@ -89,7 +89,7 @@ gnodev   # devnet lokal + UI Render
 2. ~~Skrip demo 4 anggota satu siklus penuh on-chain~~ — selesai 12 Des 2026: lingkaran #2 Completed, 4 ronde PaidOut, jaminan kembali, custody 0 (20 jt ugnot in = 20 jt out). Log: `DEMO-LOG.md`, skrip: `demo/demo_cycle.py`, Render: https://onyx.testnets.gno.land/r/g1kc4zsnmkapq3x04up4m9ezh0ggyhflyeq6rp0h/ulatbulu/circle/2
 3. ~~Repo publik + demo video narasi+subtitle~~ — selesai 12 Des 2026:
    repo https://github.com/yusufzmmz/ulat-bulu (MIT, tes hijau dari clone
-   bersih), video 101 detik narasi Bahasa Indonesia + subtitle di
+   bersih), video 249 detik (±4 menit, penjelasan detail sistem + diagram contoh) narasi Bahasa Indonesia + subtitle di
    https://github.com/yusufzmmz/ulat-bulu/releases/tag/v1.0-demo
    (skrip: `demo/make_video.py`). Draf teks submission: `SUBMISSION-DRAFT.md`.
    Submit DoraHacks menunggu Agus, sebelum 18 Des 2026 08:00 WIB.
