@@ -53,7 +53,7 @@ unrecorded, and the history lives in a notebook or group chat.
   order melati → kancil → deployer → randu, 4 rounds PaidOut, status
   Completed, collateral returned, custody 0 (20,000,000 ugnot in =
   20,000,000 ugnot out). Render:
-  https://onyx.testnets.gno.land/r/g1kc4zsnmkapq3x04up4m9ezh0ggyhflyeq6rp0h/ulatbulu/circle/2
+  https://onyx.testnets.gno.land/r/g1kc4zsnmkapq3x04up4m9ezh0ggyhflyeq6rp0h/ulatbulu:circle/2
   Full log with every tx: `DEMO-LOG.md` in the repo.
 - Tests: `gno test ./ulatbulu/...` green 7/7 (happy cycle, order
   commitment, join validation/cancel, late covered by collateral,
@@ -63,28 +63,33 @@ unrecorded, and the history lives in a notebook or group chat.
 
 - Repo (publik, MIT): https://github.com/yusufzmmz/ulat-bulu
 - Realm live (Onyx): https://onyx.testnets.gno.land/r/g1kc4zsnmkapq3x04up4m9ezh0ggyhflyeq6rp0h/ulatbulu
-- Demo circle #2 (Completed): https://onyx.testnets.gno.land/r/g1kc4zsnmkapq3x04up4m9ezh0ggyhflyeq6rp0h/ulatbulu/circle/2
+- Demo circle #2 (Completed): https://onyx.testnets.gno.land/r/g1kc4zsnmkapq3x04up4m9ezh0ggyhflyeq6rp0h/ulatbulu:circle/2
 - Demo video (249 detik (±4 menit, penjelasan detail sistem + diagram contoh), narasi Bahasa Indonesia + subtitle):
   https://github.com/yusufzmmz/ulat-bulu/releases/download/v1.0-demo/ulat-bulu-demo.mp4
   (halaman rilis: https://github.com/yusufzmmz/ulat-bulu/releases/tag/v1.0-demo)
 
-## Cara mencoba
+## How to try it
 
-1. Buka realm di Onyx (tautan di atas), baca daftar lingkaran + petunjuk ikut.
-2. Buat lingkaran: `CreateCircle(name, contribution, capacity, roundBlocks, saltHash)`
-   dengan `saltHash = sha256(salt)` pilihanmu.
-3. Anggota gabung: `Join(circleID)` + coin tepat 1x setoran (jaminan).
-4. Mulai: `Start(circleID, salt)` — urutan terkunci tampil publik.
-5. Tiap ronde: `Pay(circleID)` tepat 1x setoran; payout otomatis.
-6. Selesai: `ClaimCollateral(circleID)` menarik jaminan sisa.
+1. Open the realm on Onyx (link above) — circle list and join
+   instructions are rendered on-chain.
+2. Create a circle: `CreateCircle(name, contribution, capacity,
+   roundBlocks, saltHash)` with `saltHash = sha256(salt)` of your choice.
+3. Members join: `Join(circleID)` + exactly 1x contribution as collateral.
+4. Start: `Start(circleID, salt)` — the locked payout order becomes public.
+5. Each round: `Pay(circleID)` exactly 1x contribution; payout is automatic.
+6. Finish: `ClaimCollateral(circleID)` withdraws remaining collateral.
 
-Lokal: unduh `gno` v1.8.1, set `GNOROOT` ke checkout sumber gno v1.8.1,
-lalu `gno test -v ./ulatbulu/...` dari root repo (deps lokal di `deps/`
-membuat tes jalan offline).
+Locally: download `gno` v1.8.1, set `GNOROOT` to a gno v1.8.1 source
+checkout, then run `gno test -v ./ulatbulu/...` from the repo root
+(local `deps/` make the tests run offline).
 
-## Catatan jujur
+Note on the demo video: narration is in Indonesian with burned-in
+subtitles; the full English explanation is in the description above
+and in the repo README.
 
-- Lingkaran #1 adalah percobaan pertama yang salt-nya hilang saat skrip
-  demo mati di tengah jalan: status Open, 0 anggota, tidak ada dana
-  terkunci. Siklus yang tuntas adalah lingkaran #2.
-- Testnet saja, ugnot faucet; tidak ada dana asli, tidak ada token sendiri.
+## Honest notes
+
+- Circle #1 was a first attempt whose salt was lost when the demo
+  script died mid-run: status Open, 0 members, no funds locked.
+  The completed cycle is circle #2.
+- Testnet only, faucet ugnot; no real funds, no token of our own.
